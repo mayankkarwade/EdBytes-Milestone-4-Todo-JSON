@@ -1,0 +1,106 @@
+MILESTONE 4 – TO-DO LIST SAVED IN JSON
+
+Project: Python Command-Line To-Do List
+
+========================================
+TEST 1: Python Syntax Check
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 -m py_compile todo.py
+
+PS D:\A to-do list saved in JSON>
+
+Result: PASS – No syntax errors.
+
+========================================
+TEST 2: Display Existing Tasks
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py list
+
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+
+========================================
+TEST 3: Add a Task
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py add Learn Django REST Framework
+
+Task added: Learn Django REST Framework
+
+========================================
+TEST 4: Complete a Task
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py done 2
+
+Task completed: Write three practice functions
+
+========================================
+TEST 5: Display Updated Tasks
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py list
+
+1. [x] Read chapter 1 of the sample handbook
+2. [x] Write three practice functions
+3. [ ] Tidy the project folder
+4. [ ] Learn Django REST Framework
+
+========================================
+TEST 6: Blank Task Validation
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py add
+
+Error: Task title cannot be blank.
+
+========================================
+TEST 7: Non-numeric Task Number
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py done two
+
+Error: Task number must be numeric.
+
+========================================
+TEST 8: Invalid Task Number
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py done 99
+
+Error: Task number is outside the list.
+
+========================================
+TEST 9: Missing Task Number
+========================================
+
+PS D:\A to-do list saved in JSON> py -3 todo.py done
+
+Error: Please provide a task number.
+
+========================================
+TEST 10: Missing tasks.json
+========================================
+
+Action: Renamed tasks.json to tasks-backup.json.
+
+PS D:\A to-do list saved in JSON> py -3 todo.py list
+
+No tasks found.
+
+Result: PASS – Program starts with an empty list instead of crashing.
+
+Action: Restored tasks-backup.json to tasks.json.
+
+========================================
+WHAT I LEARNED
+========================================
+
+I learned how to use Python's JSON module to store and retrieve task data. I also learned how to handle invalid user inputs using try-except and how to work with file paths using pathlib.
+
+I learned how to use command-line arguments to perform different operations in a Python application.
+
+
